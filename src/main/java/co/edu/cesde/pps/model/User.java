@@ -4,6 +4,8 @@ import co.edu.cesde.pps.enums.UserStatus;
 import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import lombok.*;
+import lombok.Getter;
+import lombok.Setter;
 
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -85,6 +87,8 @@ public class User {
     @Builder.Default
     private List<Address> addresses = new ArrayList<>();
 
+
+
     // Métodos helper de consulta (sin efectos secundarios)
 
     /**
@@ -118,6 +122,10 @@ public class User {
     public int hashCode() {
         return Objects.hash(userId);
     }
+
+
+
+
     // toString sin navegación a objetos relacionados (solo IDs y tamaño de colecciones)
 /*
     @Override

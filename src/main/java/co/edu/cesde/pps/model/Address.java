@@ -70,4 +70,11 @@ public class Address {
     public int hashCode() {
         return Objects.hash(addressId);
     }
+
+    public boolean getIsDefault() {
+        return Boolean.TRUE.equals(isDefault);
+    }
+
+
+
 }

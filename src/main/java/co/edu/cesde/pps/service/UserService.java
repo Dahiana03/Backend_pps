@@ -14,6 +14,7 @@ import co.edu.cesde.pps.enums.UserStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
@@ -78,7 +79,7 @@ public class UserService {
 
         // Crear usuario
 
-        Role defaultRole = (Role) RoleRepository.findByNameIgnoreCase("CUSTOMER")
+        Role defaultRole = roleRepository.findByNameIgnoreCase("CUSTOMER")
                 .orElseThrow(() -> new EntityNotFoundException("Role", "CUSTOMER"));
 
         User user = User.builder()
